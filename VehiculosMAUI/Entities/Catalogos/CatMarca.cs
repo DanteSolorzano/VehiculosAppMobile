@@ -1,0 +1,10 @@
+namespace VehiculosMAUI.Entities.Catalogos
+{
+    public class CatMarca
+    {
+        public int Id { get; set; }
+        public string Marca { get; set; }
+
+        public ICollection<Vehiculo> Vehiculos { get; set; }
+    }
+}

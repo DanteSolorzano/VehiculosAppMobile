@@ -1,24 +1,32 @@
-﻿namespace VehiculosMAUI
+﻿using VehiculosMAUI.views;
+
+namespace VehiculosMAUI;
+
+public partial class MainPage : ContentPage
 {
-    public partial class MainPage : ContentPage
+    public MainPage()
     {
-        int count = 0;
+        InitializeComponent();
+    }
 
-        public MainPage()
-        {
-            InitializeComponent();
-        }
+    private async void OnVehiculosClicked(object sender, EventArgs e)
+    {
+        // Navega a la lista de vehículos
+        await Navigation.PushAsync(new ListaVehiculosPage());
+    }
 
-        private void OnCounterClicked(object? sender, EventArgs e)
-        {
-            count++;
+    private async void OnMantenimientosClicked(object sender, EventArgs e)
+    {
+        await Navigation.PushAsync(new Mantenimientos());
+    }
 
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
+    private async void OnFallasClicked(object sender, EventArgs e)
+    {
+        await DisplayAlert("Aviso", "Pantalla de Fallas en construcción", "OK");
+    }
 
-            SemanticScreenReader.Announce(CounterBtn.Text);
-        }
+    private async void OnCatalogosClicked(object sender, EventArgs e)
+    {
+        await Navigation.PushAsync(new Catalogos());
     }
 }

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TuApp.Views.HistorialMantenimiento"
+             Title="Historial de Mantenimientos"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="0">
+
+            <Grid ColumnDefinitions="Auto, *" Margin="0,0,0,10">
+                <ImageButton Grid.Column="0" 
+                             Source="back_arrow_icon.png" 
+                             WidthRequest="30" 
+                             HeightRequest="30" 
+                             BackgroundColor="Transparent" 
+                             VerticalOptions="Center"/>
+                
+                <Label Grid.Column="1" 
+                       Text="Historial de Mantenimientos" 
+                       FontSize="20" 
+                       TextColor="Black" 
+                       HorizontalOptions="Center" 
+                       VerticalOptions="Center" 
+                       Margin="-30,0,0,0"/>
+            </Grid>
+            
+            <BoxView HeightRequest="1" Color="Black" Margin="-20,0,-20,0" />
+
+            <VerticalStackLayout Spacing="0">
+                
+                <Label Text="10/03/22 - Cambio de Aceite $500" 
+                       FontSize="16" 
+                       TextColor="Black" 
+                       Padding="0,15" />
+                <BoxView HeightRequest="1" Color="Black" Margin="-20,0,-20,0" />
+
+                <Label Text="02/02/22 - Revisión de Frenos $1200" 
+                       FontSize="16" 
+                       TextColor="Black" 
+                       Padding="0,15" />
+                <BoxView HeightRequest="1" Color="Black" Margin="-20,0,-20,0" />
+                
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
